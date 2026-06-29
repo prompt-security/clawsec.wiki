@@ -141,7 +141,7 @@ Current behavior:
 Current release generator:
 - `.github/workflows/skill-release.yml`
 
-Detailed packaging and SkillSpector behavior lives in [Automation and Release Pipelines](modules/automation-release.md). This runbook only records the signing controls operators must verify.
+Detailed packaging and SkillSpector behavior lives in [Automation and Release Pipelines](modules-automation-release). This runbook only records the signing controls operators must verify.
 
 Signing controls:
 - creates `checksums.json`, signs it as `checksums.sig`, and verifies signature before publish

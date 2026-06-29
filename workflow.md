@@ -40,7 +40,7 @@
 - Older releases within same major line can be superseded/deleted by automation.
 
 ## SkillSpector Release Evidence
-Detailed SkillSpector release behavior lives in [Automation and Release Pipelines](modules/automation-release.md). Keep the detailed scanner command, staged-payload rules, PR comment behavior, and release-asset list there so scanner changes have one primary documentation owner.
+Detailed SkillSpector release behavior lives in [Automation and Release Pipelines](modules-automation-release). Keep the detailed scanner command, staged-payload rules, PR comment behavior, and release-asset list there so scanner changes have one primary documentation owner.
 
 ## Advisory Workflow Details
 - NVD workflow determines incremental window from previous feed `updated` timestamp.

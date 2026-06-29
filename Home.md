@@ -4,53 +4,53 @@
 - Purpose: Document ClawSec as a combined web catalog, signed advisory channel, and multi-skill security distribution system.
 - Tech stack: React 19 + Vite + TypeScript frontend, Node/ESM scripts, Python utilities, Bash automation, GitHub Actions pipelines.
 - Entry points: `index.tsx`, `App.tsx`, `scripts/prepare-to-push.sh`, `scripts/populate-local-feed.sh`, `scripts/populate-local-skills.sh`, workflow files under `.github/workflows/`.
-- Where to start: Read [Overview](overview.md), then [Architecture](architecture.md), then module pages for the area you are editing.
+- Where to start: Read [Overview](overview), then [Architecture](architecture), then module pages for the area you are editing.
 - How to navigate: Use Guides for cross-cutting concerns, Operations for runbooks and migration plans, Modules for implementation boundaries, and Source References at the end of each page to jump into code.
 
 ## Start Here
-- [Overview](overview.md)
-- [Architecture](architecture.md)
+- [Overview](overview)
+- [Architecture](architecture)
 
 ## Translations
-- [Español](es/INDEX.md)
-- [한국어](ko/INDEX.md)
-- [Français (draft scaffold)](fr/INDEX.md)
-- [Deutsch (draft scaffold)](de/INDEX.md)
-- [日本語 (draft scaffold)](ja/INDEX.md)
+- [Español](es-Home)
+- [한국어](ko-Home)
+- [Français (draft scaffold)](fr-Home)
+- [Deutsch (draft scaffold)](de-Home)
+- [日本語 (draft scaffold)](ja-Home)
 
 ## Guides
-- [Localization Workflow](localization.md)
-- [Dependencies](dependencies.md)
-- [Data Flow](data-flow.md)
-- [Configuration](configuration.md)
-- [Testing](testing.md)
-- [Workflow](workflow.md)
-- [Security](security.md)
+- [Localization Workflow](localization)
+- [Dependencies](dependencies)
+- [Data Flow](data-flow)
+- [Configuration](configuration)
+- [Testing](testing)
+- [Workflow](workflow)
+- [Security](security)
 
 ## Operations
-- [Security Signing Runbook](security-signing-runbook.md)
-- [Signed Feed Migration Plan](migration-signed-feed.md)
-- [Platform Verification Checklist](platform-verification.md)
-- [Cross-Platform Remediation Plan](remediation-plan.md)
+- [Security Signing Runbook](security-signing-runbook)
+- [Signed Feed Migration Plan](migration-signed-feed)
+- [Platform Verification Checklist](platform-verification)
+- [Cross-Platform Remediation Plan](remediation-plan)
 
 ## Modules
-- [Frontend Web App](modules/frontend-web.md)
-- [ClawSec Suite Core](modules/clawsec-suite.md)
-- [ClawSec Scanner](modules/clawsec-scanner.md)
-- [Hermes Attestation Guardian](modules/hermes-attestation-guardian.md)
-- [Hermes Attestation Guardian Draft History (Archived)](modules/hermes-attestation-guardian-draft-history.md)
-- [NanoClaw Integration](modules/nanoclaw-integration.md)
-- [Picoclaw Security Guardian](modules/picoclaw-security-guardian.md)
-- [Picoclaw Self Pen Testing](modules/picoclaw-self-pen-testing.md)
-- [Runtime Traffic Guardian Baseline](modules/runtime-traffic-guardian-baseline.md)
-- [Automation and Release Pipelines](modules/automation-release.md)
-- [Local Validation and Packaging Tools](modules/local-tooling.md)
+- [Frontend Web App](modules-frontend-web)
+- [ClawSec Suite Core](modules-clawsec-suite)
+- [ClawSec Scanner](modules-clawsec-scanner)
+- [Hermes Attestation Guardian](modules-hermes-attestation-guardian)
+- [Hermes Attestation Guardian Draft History (Archived)](modules-hermes-attestation-guardian-draft-history)
+- [NanoClaw Integration](modules-nanoclaw-integration)
+- [Picoclaw Security Guardian](modules-picoclaw-security-guardian)
+- [Picoclaw Self Pen Testing](modules-picoclaw-self-pen-testing)
+- [Runtime Traffic Guardian Baseline](modules-runtime-traffic-guardian-baseline)
+- [Automation and Release Pipelines](modules-automation-release)
+- [Local Validation and Packaging Tools](modules-local-tooling)
 
 ## Glossary
-- [Glossary](glossary.md)
+- [Glossary](glossary)
 
 ## Generation Metadata
-- [Generation Metadata](GENERATION.md)
+- [Generation Metadata](GENERATION)
 
 ## Update Notes
 - 2026-05-04: Added runtime traffic guardian baseline module and platform-specific skill scaffolds for OpenClaw, Hermes, NanoClaw, and Picoclaw.
