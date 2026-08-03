@@ -9,6 +9,7 @@
 
 ## Start Here
 - [Overview](overview)
+- [Skill Feature Matrix](skill-feature-matrix)
 - [Architecture](architecture)
 
 ## Translations

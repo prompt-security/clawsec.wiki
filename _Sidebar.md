@@ -4,6 +4,7 @@
 
 ## Start Here
 - [Overview](overview)
+- [Skill Feature Matrix](skill-feature-matrix)
 - [Architecture](architecture)
 
 ## Guides
@@ -43,6 +44,7 @@
 ## Translations
 - **[es](es-Home)**
   - [overview](es-overview)
+  - [skill feature matrix](es-skill-feature-matrix)
   - [architecture](es-architecture)
   - [localization](es-localization)
   - [dependencies](es-dependencies)
@@ -60,6 +62,7 @@
   - [GENERATION](es-GENERATION)
 - **[ko](ko-Home)**
   - [overview](ko-overview)
+  - [skill feature matrix](ko-skill-feature-matrix)
   - [architecture](ko-architecture)
   - [localization](ko-localization)
   - [dependencies](ko-dependencies)
@@ -77,6 +80,7 @@
   - [GENERATION](ko-GENERATION)
 - **[fr](fr-Home)**
   - [overview](fr-overview)
+  - [skill feature matrix](fr-skill-feature-matrix)
   - [architecture](fr-architecture)
   - [localization](fr-localization)
   - [dependencies](fr-dependencies)
@@ -94,6 +98,7 @@
   - [GENERATION](fr-GENERATION)
 - **[de](de-Home)**
   - [overview](de-overview)
+  - [skill feature matrix](de-skill-feature-matrix)
   - [architecture](de-architecture)
   - [localization](de-localization)
   - [dependencies](de-dependencies)
@@ -111,6 +116,7 @@
   - [GENERATION](de-GENERATION)
 - **[ja](ja-Home)**
   - [overview](ja-overview)
+  - [skill feature matrix](ja-skill-feature-matrix)
   - [architecture](ja-architecture)
   - [localization](ja-localization)
   - [dependencies](ja-dependencies)

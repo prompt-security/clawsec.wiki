@@ -14,6 +14,7 @@ Review status: draft
 
 ## Start Here
 - [Overview](fr-overview)
+- [Matrice des fonctionnalités par skill](fr-skill-feature-matrix)
 - [Architecture](fr-architecture)
 
 ## Translations

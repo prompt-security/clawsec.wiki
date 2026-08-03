@@ -6,6 +6,7 @@
 
 ## 시작하기
 - [Overview (KO)](ko-overview)
+- [스킬 기능 매트릭스](ko-skill-feature-matrix)
 - [Overview (EN)](overview)
 - [Architecture (EN)](architecture)
 

@@ -14,6 +14,7 @@ Review status: draft
 
 ## Start Here
 - [Overview](de-overview)
+- [Skill-Funktionsmatrix](de-skill-feature-matrix)
 - [Architecture](de-architecture)
 
 ## Translations

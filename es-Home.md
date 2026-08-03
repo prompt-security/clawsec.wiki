@@ -9,6 +9,7 @@
 
 ## Empieza aquí
 - [Overview (ES)](es-overview)
+- [Matriz de funciones por skill](es-skill-feature-matrix)
 - [Architecture (EN)](architecture)
 
 ## Guías

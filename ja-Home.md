@@ -14,6 +14,7 @@ Review status: draft
 
 ## Start Here
 - [Overview](ja-overview)
+- [スキル機能マトリックス](ja-skill-feature-matrix)
 - [Architecture](ja-architecture)
 
 ## Translations
